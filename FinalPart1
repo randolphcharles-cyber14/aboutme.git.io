@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Your Name — About</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="container header" role="banner">
+    <a class="brand" href="index.html" aria-label="Home - Your Name">
+      <div class="logo" aria-hidden="true">YN</div>
+      <div>
+        <div class="site-title">Your Name</div>
+        <div class="small">Web developer • Designer • Builder</div>
+      </div>
+    </a>
+
+    <nav role="navigation" aria-label="Primary">
+      <button id="menuToggle" class="menu-toggle" aria-expanded="false" aria-controls="mobileNav">Menu</button>
+      <div class="nav" aria-hidden="false">
+        <a href="index.html" aria-current="page">About</a>
+        <a href="skills.html">My Skills</a>
+        <a href="projects.html">My Projects</a>
+        <a href="contact.html">Contact</a>
+      </div>
+
+      <div id="mobileNav" class="mobile-nav" aria-hidden="true"></div>
+    </nav>
+  </header>
+
+  <main id="main" class="container" role="main">
+    <section class="page-hero card" aria-labelledby="about-title">
+      <div class="avatar" aria-hidden="true">YN</div>
+      <div class="hero-text">
+        <h1 id="about-title">Hi — I’m Your Name</h1>
+        <p class="small">I build accessible websites and nice user experiences. I’m passionate about clean code, good design, and learning every day.</p>
+      </div>
+    </section>
+
+    <div class="grid">
+      <section class="card" aria-labelledby="about-me">
+        <h2 id="about-me">About Me</h2>
+        <p class="bio">
+          I’m a web developer based in [City]. I enjoy building projects that solve real problems and learning new technologies.
+          Replace this text with 2–4 short paragraphs describing who you are, what you do, and what you want to build.
+        </p>
+
+        <h3 style="margin-top:1rem">Quick facts</h3>
+        <ul>
+          <li class="small">Location: City, Country</li>
+          <li class="small">Available for: Freelance / Full-time</li>
+          <li class="small">Email: <a href="mailto:you@example.com">you@example.com</a></li>
+        </ul>
+      </section>
+
+      <aside class="card" aria-labelledby="skills-side">
+        <h3 id="skills-side">Skills</h3>
+        <div class="skills" aria-hidden="false">
+          <span class="skill">HTML</span>
+          <span class="skill">CSS</span>
+          <span class="skill">JavaScript</span>
+          <span class="skill">React</span>
+          <span class="skill">Accessibility</span>
+          <span class="skill">Design</span>
+        </div>
+
+        <h4 style="margin-top:1rem">Download</h4>
+        <p class="small">Resume: <a href="#" download>Download PDF</a></p>
+      </aside>
+    </div>
+
+    <section class="card" style="margin-top:1.25rem;">
+      <h3>Get in touch</h3>
+      <p class="small">I’m currently open to new opportunities. <a href="contact.html">Contact me</a> and let’s talk.</p>
+    </section>
+
+    <footer class="footer">
+      <p>© <span id="year"></span> Your Name — Built with accessibility in mind.</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+  <script>
+    // small inline script to set year and mobile nav links
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const mobileNav = document.getElementById('mobileNav');
+    mobileNav.innerHTML = `
+      <a href="index.html">About</a>
+      <a href="skills.html">My Skills</a>
+      <a href="projects.html">My Projects</a>
+      <a href="contact.html">Contact</a>
+    `;
+  </script>
+</body>
+</html>
